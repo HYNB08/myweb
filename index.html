@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>父母性别预测</title>
+    <link rel="stylesheet" href="/myweb/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>父母性别预测</h1>
+            <p>通过科学算法预测父母性别</p>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        
+        <div class="question-container" id="questionContainer">
+            <div class="question" id="question1" data-question="1">
+                <h2>问题 1/4</h2>
+                <p>请选择你要预测的亲属：</p>
+                <div class="options">
+                    <button class="option-btn" data-value="father">爸爸</button>
+                    <button class="option-btn" data-value="mother">妈妈</button>
+                    <button class="option-btn" data-value="paternal_grandfather">爷爷</button>
+                    <button class="option-btn" data-value="paternal_grandmother">奶奶</button>
+                    <button class="option-btn" data-value="maternal_grandfather">外公</button>
+                    <button class="option-btn" data-value="maternal_grandmother">外婆</button>
+                    <button class="option-btn" data-value="elder_paternal_uncle">大伯</button>
+                    <button class="option-btn" data-value="second_paternal_uncle">二伯</button>
+                    <button class="option-btn" data-value="younger_paternal_uncle">叔叔</button>
+                    <button class="option-btn" data-value="paternal_aunt_in_law">婶婶</button>
+                    <button class="option-btn" data-value="paternal_aunt">姑姑</button>
+                    <button class="option-btn" data-value="maternal_uncle">舅舅</button>
+                    <button class="option-btn" data-value="maternal_uncle_wife">舅妈</button>
+                    <button class="option-btn" data-value="maternal_aunt">姨妈</button>
+                    <button class="option-btn" data-value="maternal_aunt_husband">姨夫</button>
+                </div>
+                <button class="next-btn" id="next1" disabled>下一题</button>
+            </div>
+            
+            <div class="question" id="question2" data-question="2" style="display: none;">
+                <h2>问题 2/4</h2>
+                <p id="q2-text">请先选择亲属后开始作答</p>
+                <div class="options" id="q2-options"></div>
+                <button class="next-btn" id="next2" disabled>下一题</button>
+            </div>
+            
+            <div class="question" id="question3" data-question="3" style="display: none;">
+                <h2>问题 3/4</h2>
+                <p id="q3-text">请先选择亲属后开始作答</p>
+                <div class="options" id="q3-options"></div>
+                <button class="next-btn" id="next3" disabled>下一题</button>
+            </div>
+            
+            <div class="question" id="question4" data-question="4" style="display: none;">
+                <h2>问题 4/4</h2>
+                <p id="q4-text">请先选择亲属后开始作答</p>
+                <div class="options" id="q4-options"></div>
+                <button class="next-btn" id="next4" disabled>提交问卷</button>
+            </div>
+        </div>
+        
+        <div class="loading" id="loading" style="display: none;">
+            <div class="loading-spinner"></div>
+            <p>量子分析中，请稍等。。。</p>
+        </div>
+        
+        <div class="result" id="result" style="display: none;">
+            <h2>预测结果</h2>
+            <div class="result-content" id="resultContent"></div>
+            <button class="restart-btn" id="restartBtn">重新开始</button>
+        </div>
+        
+        <div class="footer">
+            <p>更多</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
